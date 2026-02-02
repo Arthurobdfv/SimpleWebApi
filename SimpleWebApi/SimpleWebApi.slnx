@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="../SimpleWebApi.Application.Tests/SimpleWebApi.Application.Tests.csproj" />
+    <Project Path="../SimpleWebApi.Domain.Tests/SimpleWebApi.Domain.Tests.csproj" />
+    <Project Path="../SimpleWebApi.Tests/SimpleWebApi.Tests.csproj" />
+  </Folder>
+  <Project Path="../SimpleWebApi.Application/SimpleWebApi.Application.csproj" />
+  <Project Path="../SimpleWebApi.Common/SimpleWebApi.Common.csproj" />
+  <Project Path="../SimpleWebApi.Domain/SimpleWebApi.Domain.csproj" />
+  <Project Path="../SimpleWebApi.Infra/SimpleWebApi.Infra.csproj" />
+  <Project Path="SimpleWebApi.csproj" />
+</Solution>
